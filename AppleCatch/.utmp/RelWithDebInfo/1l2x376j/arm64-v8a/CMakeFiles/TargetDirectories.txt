@@ -1,0 +1,5 @@
+/Users/tung/VR_AR/Apple_Catch/AppleCatch/.utmp/RelWithDebInfo/1l2x376j/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/tung/VR_AR/Apple_Catch/AppleCatch/.utmp/RelWithDebInfo/1l2x376j/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/Users/tung/VR_AR/Apple_Catch/AppleCatch/.utmp/RelWithDebInfo/1l2x376j/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/Users/tung/VR_AR/Apple_Catch/AppleCatch/.utmp/RelWithDebInfo/1l2x376j/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/Users/tung/VR_AR/Apple_Catch/AppleCatch/.utmp/RelWithDebInfo/1l2x376j/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
